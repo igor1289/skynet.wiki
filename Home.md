@@ -1,1 +1,4 @@
-Welcome to the skynet wiki!
+# Welcome to the Skynet++ wiki!
+
+English
+[[Русский]]

@@ -1,4 +1,4 @@
 # Welcome to the Skynet++ wiki!
 
-English
-[[Русский]]
+ENG
+[[RU]]
